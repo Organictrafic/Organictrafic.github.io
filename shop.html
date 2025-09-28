@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Shop - Organic Grocery Store</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/vendor.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container-fluid">
+            <div class="row py-3 border-bottom">
+                <div class="col-sm-4 col-lg-2 text-center text-sm-start d-flex gap-3 justify-content-center justify-content-md-start">
+                    <div class="d-flex align-items-center my-3 my-sm-0">
+                        <a href="index.html">
+                            <img src="images/logo.svg" alt="logo" class="img-fluid">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-sm-6 offset-sm-2 offset-md-0 col-lg-4">
+                    <div class="search-bar row bg-light p-2 rounded-4">
+                        <div class="col-11 col-md-7">
+                            <form id="search-form" class="text-center" action="shop.html" method="get">
+                                <input type="text" name="search" id="search-input" class="form-control border-0 bg-transparent" placeholder="Search products...">
+                            </form>
+                        </div>
+                        <div class="col-1">
+                            <button type="submit" form="search-form" class="btn p-0 border-0 bg-transparent">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M21.71 20.29L18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a1 1 0 0 0 1.42 0a1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 7-7a7 7 0 0 1-7 7Z"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <ul class="navbar-nav list-unstyled d-flex flex-row gap-3 gap-lg-5 justify-content-center flex-wrap align-items-center mb-0 fw-bold text-uppercase text-dark">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a href="shop.html" class="nav-link">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-lg py-5">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="mb-4">Shop All Products</h1>
+                <div id="search-results" class="mb-4" style="display: none;">
+                    <h3>Search Results</h3>
+                    <div id="results-container"></div>
+                </div>
+                <div class="product-grid row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4" id="product-grid">
+                    <div class="col product-item" data-name="whole wheat sandwich bread" data-category="bakery">
+                        <div class="card h-100">
+                            <img src="images/product-thumb-1.png" class="card-img-top" alt="Product">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Whole Wheat Sandwich Bread</h5>
+                                <div class="rating mb-2">
+                                    <span class="text-warning">★★★★☆</span>
+                                    <span>(222)</span>
+                                </div>
+                                <div class="price">
+                                    <del class="text-muted">$24.00</del>
+                                    <span class="fw-bold text-dark">$18.00</span>
+                                </div>
+                                <button class="btn btn-primary mt-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product-item" data-name="organic baby spinach" data-category="vegetables">
+                        <div class="card h-100">
+                            <img src="images/product-thumb-4.png" class="card-img-top" alt="Product">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Organic Baby Spinach</h5>
+                                <div class="rating mb-2">
+                                    <span class="text-warning">★★★★☆</span>
+                                    <span>(189)</span>
+                                </div>
+                                <div class="price">
+                                    <del class="text-muted">$12.00</del>
+                                    <span class="fw-bold text-dark">$9.00</span>
+                                </div>
+                                <button class="btn btn-primary mt-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product-item" data-name="fresh salmon" data-category="seafood">
+                        <div class="card h-100">
+                            <img src="images/product-thumb-6.png" class="card-img-top" alt="Product">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Fresh Salmon</h5>
+                                <div class="rating mb-2">
+                                    <span class="text-warning">★★★★★</span>
+                                    <span>(156)</span>
+                                </div>
+                                <div class="price">
+                                    <span class="fw-bold text-dark">$28.00</span>
+                                </div>
+                                <button class="btn btn-primary mt-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product-item" data-name="granny smith apples" data-category="fruits">
+                        <div class="card h-100">
+                            <img src="images/product-thumb-8.png" class="card-img-top" alt="Product">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Granny Smith Apples</h5>
+                                <div class="rating mb-2">
+                                    <span class="text-warning">★★★★☆</span>
+                                    <span>(134)</span>
+                                </div>
+                                <div class="price">
+                                    <del class="text-muted">$8.00</del>
+                                    <span class="fw-bold text-dark">$6.00</span>
+                                </div>
+                                <button class="btn btn-primary mt-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product-item" data-name="organic milk" data-category="dairy">
+                        <div class="card h-100">
+                            <img src="images/product-thumb-9.png" class="card-img-top" alt="Product">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Organic 2% Milk</h5>
+                                <div class="rating mb-2">
+                                    <span class="text-warning">★★★★★</span>
+                                    <span>(245)</span>
+                                </div>
+                                <div class="price">
+                                    <span class="fw-bold text-dark">$5.50</span>
+                                </div>
+                                <button class="btn btn-primary mt-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product-item" data-name="orange juice" data-category="beverages">
+                        <div class="card h-100">
+                            <img src="images/product-thumb-11.png" class="card-img-top" alt="Product">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Pure Orange Juice</h5>
+                                <div class="rating mb-2">
+                                    <span class="text-warning">★★★★☆</span>
+                                    <span>(98)</span>
+                                </div>
+                                <div class="price">
+                                    <del class="text-muted">$7.00</del>
+                                    <span class="fw-bold text-dark">$5.50</span>
+                                </div>
+                                <button class="btn btn-primary mt-2">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/jquery-1.11.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Search functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchForm = document.getElementById('search-form');
+            const searchInput = document.getElementById('search-input');
+            const productGrid = document.getElementById('product-grid');
+            const searchResults = document.getElementById('search-results');
+            const resultsContainer = document.getElementById('results-container');
+
+            // Get URL parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            const searchQuery = urlParams.get('search');
+            const categoryFilter = urlParams.get('category');
+
+            if (searchQuery) {
+                searchInput.value = searchQuery;
+                performSearch(searchQuery);
+            }
+
+            if (categoryFilter) {
+                filterByCategory(categoryFilter);
+            }
+
+            searchForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const query = searchInput.value.trim();
+                if (query) {
+                    performSearch(query);
+                    // Update URL
+                    const newUrl = new URL(window.location);
+                    newUrl.searchParams.set('search', query);
+                    window.history.pushState({}, '', newUrl);
+                }
+            });
+
+            function performSearch(query) {
+                const products = document.querySelectorAll('.product-item');
+                let found = false;
+
+                resultsContainer.innerHTML = '';
+                
+                products.forEach(product => {
+                    const productName = product.getAttribute('data-name').toLowerCase();
+                    const productCategory = product.getAttribute('data-category').toLowerCase();
+                    
+                    if (productName.includes(query.toLowerCase()) || productCategory.includes(query.toLowerCase())) {
+                        const clone = product.cloneNode(true);
+                        resultsContainer.appendChild(clone);
+                        found = true;
+                    }
+                });
+
+                if (found) {
+                    searchResults.style.display = 'block';
+                    productGrid.style.display = 'none';
+                } else {
+                    resultsContainer.innerHTML = '<p class="text-center">No products found for "' + query + '"</p>';
+                    searchResults.style.display = 'block';
+                    productGrid.style.display = 'none';
+                }
+            }
+
+            function filterByCategory(category) {
+                const products = document.querySelectorAll('.product-item');
+                
+                products.forEach(product => {
+                    const productCategory = product.getAttribute('data-category').toLowerCase();
+                    
+                    if (productCategory.includes(category.toLowerCase())) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
